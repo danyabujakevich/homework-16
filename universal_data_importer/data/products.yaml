@@ -1,0 +1,5 @@
+products:
+  - product_id: 8
+    name: Keyboard
+    price: 60
+    category: Electronics

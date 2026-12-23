@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+    <product><product_id>6</product_id><name>Headphones</name><price>80</price><category>Electronics</category></product>
+    <product><product_id>7</product_id><name>Lamp</name><price>40</price><category>Home</category></product>
+</products>

@@ -1,0 +1,4 @@
+[
+    {"product_id": 4, "name": "Mouse", "price": 25, "category": "Electronics"},
+    {"product_id": 5, "name": "Table", "price": 200, "category": "Furniture"}
+]
